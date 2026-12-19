@@ -1,0 +1,6 @@
+{
+  "name": "SD TV LIVE",
+  "description": "Native Android IPTV player for phones and Android TV featuring Media3 ExoPlayer (HLS, DASH, MP4), configurable JSON catalog API, Room offline caching, favorites, and responsive D-pad/touch navigation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
